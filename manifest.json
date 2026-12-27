@@ -1,0 +1,11 @@
+{
+  "name": "SmartTV_Live",
+  "version_number": "0.4.0",
+  "website_url": "https://github.com/forderdev/SmartTVLive",
+  "description": "0.9.x | Watch YouTube and Twitch live streams on Moddy's SmartTV. Past Twitch streams work too. Unofficial add-on.",
+  "dependencies": [
+    "Thunderstore-unreal_shimloader-1.1.7",
+    "Moddy-SmartTV-0.9.6",
+    "forder-FusionFix-1.0.0"
+  ]
+}
